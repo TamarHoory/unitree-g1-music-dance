@@ -6,9 +6,9 @@ An end-to-end robotics and audio signal-processing project that makes a **29-DOF
 
 ## Demo Video
 
-> **Unitree G1 Dancing to the Beat of a Song** *(Unlisted YouTube demo — link to be inserted right after upload completes)*
->
-> `VIDEO_LINK_PENDING`
+[![Unitree G1 Dancing to the Beat of a Song](https://img.youtube.com/vi/BRP5ThE6-u4/hqdefault.jpg)](https://www.youtube.com/watch?v=BRP5ThE6-u4)
+
+▶ **Watch on YouTube (Unlisted):** [Unitree G1 Dancing to the Beat of a Song](https://www.youtube.com/watch?v=BRP5ThE6-u4)
 
 ---
 
