@@ -1,0 +1,7 @@
+# Core simulation & math
+mujoco>=3.0.0
+numpy>=1.24.0
+
+# Neural BPM estimation (recommended: install CPU-only PyTorch first on VMs)
+# pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+deeprhythm>=0.0.10
